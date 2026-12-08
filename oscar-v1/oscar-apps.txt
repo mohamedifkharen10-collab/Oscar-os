@@ -1,0 +1,6 @@
+# OSCAR OS v1 - Apps to INCLUDE
+- OscarLauncher - Minimal Dark Launcher
+- OscarFiles - File Manager
+- OscarTerminal - Termux
+- OscarStore - F-Droid (offline app store)
+- Calculator, Clock, Gallery, Camera

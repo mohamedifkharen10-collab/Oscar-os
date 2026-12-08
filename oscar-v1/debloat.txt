@@ -1,0 +1,10 @@
+# OSCAR OS v1 - Remove Samsung Bloat - Keep only essentials
+# DO NOT REMOVE - System, Phone, Settings, Keyboard
+SamsungApps
+SamsungPay
+SHealth
+SVoice
+GalaxyApps
+HancomOffice
+Flipboard
+PeelSmartRemote

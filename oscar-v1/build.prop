@@ -1,0 +1,19 @@
+# OSCAR OS v1 - SM-T285 gtexslte
+ro.build.id=LMY47V
+ro.build.version.sdk=22
+ro.build.version.release=5.1.1
+ro.build.display.id=OscarOS-v1.0
+ro.product.model=Oscar OS - SM-T285
+ro.product.brand=Oscar
+ro.product.name=gtexslte
+ro.product.device=gtexslte
+ro.build.description=OscarOS-v1.0-gtexslte
+# Performance - Low RAM
+ro.config.low_ram=true
+persist.sys.purgeable_assets=1
+ro.sys.fw.bg_apps_limit=8
+# Dark + Minimal
+persist.sys.theme=dark
+ro.config.hw_quickpoweron=true
+# No bloat
+ro.config.nocheckin=1
