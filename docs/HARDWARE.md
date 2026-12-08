@@ -65,3 +65,6 @@ Milestone 0 — Hardware documentation
 7. Important Notice
 
 OSCAR OS is currently in its foundation stage. No bootable OSCAR OS image exists yet. The tablet must not be flashed until compatibility and recovery procedures have been verified.
+- SE for Android: Enforcing SEPF_SM-T285_5.1.1_0071
+- Security software: ASKS v1.2_161011
+  
