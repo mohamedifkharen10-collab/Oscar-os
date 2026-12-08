@@ -1,0 +1,4 @@
+# OSCAR OS Boot Animation - 1280x800 for T285
+# Dark background, white OSCAR text
+1280 800 30
+p 1 0 part0

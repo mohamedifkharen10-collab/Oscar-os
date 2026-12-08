@@ -1,0 +1,4 @@
+OSCAR OS v1 - Dark Minimal Wallpaper
+Background: #000000 black
+Text: OSCAR - center, white
+For: SM-T285 1280x800
