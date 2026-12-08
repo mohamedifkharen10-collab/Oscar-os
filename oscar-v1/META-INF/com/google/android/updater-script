@@ -1,0 +1,14 @@
+ui_print(" ");
+ui_print("==============================");
+ui_print("  OSCAR OS v1");
+ui_print("  For SM-T285 gtexslte");
+ui_print("==============================");
+ui_print(" ");
+assert(getprop("ro.product.device") == "gtexslte" || getprop("ro.build.product") == "gtexslte");
+ui_print("Device OK - gtexslte");
+mount("ext4", "EMMC", "/dev/block/platform/soc/soc:ap-ahb/20600000.sdio/by-name/SYSTEM", "/system");
+ui_print("Installing Oscar OS...");
+package_extract_dir("system", "/system");
+package_extract_file("build.prop", "/system/build.prop");
+unmount("/system");
+ui_print("Oscar OS v1 Installed!");
